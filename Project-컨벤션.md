@@ -30,5 +30,7 @@
 [google-java-format](https://plugins.jetbrains.com/plugin/8527-google-java-format)
 
 ## iOS code 규칙
+[swift-style-guide](https://github.com/StyleShare/swift-style-guide)
 
 ## Android code 규칙
+[ktlint](https://plugins.jetbrains.com/plugin/15057-ktlint-unofficial-)
