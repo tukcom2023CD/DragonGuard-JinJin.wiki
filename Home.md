@@ -6,7 +6,9 @@
 * [Database ERD](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/Service#database-erd)
 
 ## Project 컨벤션
-* Git 커밋 메시지 규칙
-* Pull Request 규칙
-* Branch 규칙
-* 백엔드 code 규칙
+* [Git 커밋 메시지 규칙](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/Project-%EC%BB%A8%EB%B2%A4%EC%85%98#git-commit-%EA%B7%9C%EC%B9%99)
+* [Pull Request 규칙](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/Project-%EC%BB%A8%EB%B2%A4%EC%85%98#pr-%EA%B7%9C%EC%B9%99)
+* [Branch 규칙](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/Project-%EC%BB%A8%EB%B2%A4%EC%85%98#branch-%EA%B7%9C%EC%B9%99)
+* [백엔드 code 규칙](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/Project-%EC%BB%A8%EB%B2%A4%EC%85%98#%EB%B0%B1%EC%97%94%EB%93%9C-code-%EA%B7%9C%EC%B9%99)
+* [iOS code 규칙](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/Project-%EC%BB%A8%EB%B2%A4%EC%85%98#ios-code-%EA%B7%9C%EC%B9%99)
+* [Android code 규칙](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/Project-%EC%BB%A8%EB%B2%A4%EC%85%98#android-code-%EA%B7%9C%EC%B9%99)
