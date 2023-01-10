@@ -4,6 +4,7 @@
 * [시스템 기능 명세](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8)
 * [API 명세](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#api-%EB%AA%85%EC%84%B8)
 * [Database ERD](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#database-erd)
+* [시스템 구성도](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B5%AC%EC%84%B1%EB%8F%84)
 
 ## Project 컨벤션
 * [Git 커밋 메시지 규칙](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/Project-%EC%BB%A8%EB%B2%A4%EC%85%98#git-commit-%EA%B7%9C%EC%B9%99)
