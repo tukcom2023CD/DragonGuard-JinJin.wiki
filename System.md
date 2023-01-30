@@ -1,4 +1,6 @@
 ## 시스템 기능 요구사항 명세
+<img width="307" alt="image" src="https://user-images.githubusercontent.com/89020004/215414430-a806e233-3cec-4c91-8321-17596a8a454f.png">
+<img width="306" alt="image" src="https://user-images.githubusercontent.com/89020004/215414523-e703a7b7-733d-46dd-955a-705ef3d10999.png">
 
 ## API 명세
 
