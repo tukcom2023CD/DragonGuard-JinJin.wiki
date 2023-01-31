@@ -3,7 +3,11 @@
 <img width="306" alt="image" src="https://user-images.githubusercontent.com/89020004/215414523-e703a7b7-733d-46dd-955a-705ef3d10999.png">
 
 ## API 명세
+### Backend API
 https://ohksj77.github.io/DragonGuard-JinJin-API-Docs/
+### Scrapping Module API
+<img width="1074" alt="image" src="https://user-images.githubusercontent.com/89020004/215683249-c15caf07-7764-4929-86ca-bc82eaeb878f.png">
+
 
 ## Database ERD (2023-01-30 ver)
 <img width="486" alt="image" src="https://user-images.githubusercontent.com/89020004/215414019-9f81d012-ae29-4bf0-ab54-8c71b3ad511f.png">
