@@ -6,7 +6,7 @@
 ### Backend API
 https://ohksj77.github.io/DragonGuard-JinJin-API-Docs/
 ### Scrapping Module API
-<img width="1074" alt="image" src="https://user-images.githubusercontent.com/89020004/215683249-c15caf07-7764-4929-86ca-bc82eaeb878f.png">
+<img width="1090" alt="image" src="https://user-images.githubusercontent.com/89020004/216828944-75cf2771-eee8-4580-a482-3ebebc48e1aa.png">
 
 
 ## Database ERD (2023-01-30 ver)
