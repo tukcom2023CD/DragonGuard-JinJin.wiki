@@ -5,7 +5,7 @@
 ## API 명세
 ### Backend API
 https://ohksj77.github.io/DragonGuard-JinJin-API-Docs/
-### Scrapping Module API
+### Scraping API
 <img width="1090" alt="image" src="https://user-images.githubusercontent.com/89020004/216828944-75cf2771-eee8-4580-a482-3ebebc48e1aa.png">
 
 
