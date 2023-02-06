@@ -2,7 +2,7 @@
 <img width="307" alt="image" src="https://user-images.githubusercontent.com/89020004/215414430-a806e233-3cec-4c91-8321-17596a8a454f.png">
 <img width="306" alt="image" src="https://user-images.githubusercontent.com/89020004/215414523-e703a7b7-733d-46dd-955a-705ef3d10999.png">
 
-## API 명세
+## API 명세 (2023-02-06 ver)
 ### Backend API
 https://ohksj77.github.io/DragonGuard-JinJin-API-Docs/
 ### Scraping API
