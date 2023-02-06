@@ -2,7 +2,7 @@
 <img width="307" alt="image" src="https://user-images.githubusercontent.com/89020004/215414430-a806e233-3cec-4c91-8321-17596a8a454f.png">
 <img width="306" alt="image" src="https://user-images.githubusercontent.com/89020004/215414523-e703a7b7-733d-46dd-955a-705ef3d10999.png">
 
-## API 명세 (2023-02-06 ver)
+## API 명세
 ### Backend API
 https://ohksj77.github.io/DragonGuard-JinJin-API-Docs/
 ### Scraping API
@@ -13,7 +13,7 @@ https://ohksj77.github.io/DragonGuard-JinJin-API-Docs/
 ### Kafka Topics
 <img width="685" alt="4" src="https://user-images.githubusercontent.com/89020004/216883246-34421263-8df1-422f-b5c7-1a907ec0f9eb.png">
 
-## Database ERD (2023-02-06 ver)
+## Database ERD
 <img width="514" alt="image" src="https://user-images.githubusercontent.com/89020004/216829236-1d628bc1-942b-41e4-90ed-fccdc6f515d2.png">
 
 ## 시스템구성도 
