@@ -13,7 +13,7 @@ https://ohksj77.github.io/DragonGuard-JinJin-API-Docs/
 <img width="514" alt="image" src="https://user-images.githubusercontent.com/89020004/216829236-1d628bc1-942b-41e4-90ed-fccdc6f515d2.png">
 
 ## 시스템구성도 
-![image](https://user-images.githubusercontent.com/89020004/218309529-e7f64e98-0bed-4c03-840e-013b6aca6e8e.png)
+![image](https://user-images.githubusercontent.com/89020004/218316588-a0d6ee87-ddf5-4b39-baa6-7d7144fd2416.png)
 
 ## 모듈구성도
 ![image](https://user-images.githubusercontent.com/89020004/213208578-65bc5d97-8d46-456d-bd93-bb7dd79eec71.png)
