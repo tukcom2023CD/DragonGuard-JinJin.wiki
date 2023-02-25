@@ -7,7 +7,7 @@
 https://ohksj77.github.io/DragonGuard-JinJin-API-Docs/
 
 ### Kafka Topics
-<img width="644" alt="image" src="https://user-images.githubusercontent.com/89020004/218307243-244d326c-eac1-4c3c-81b9-30e39718a371.png">
+<img width="645" alt="image" src="https://user-images.githubusercontent.com/89020004/221350917-a39bf29b-8fb2-408d-976d-b97de6437cc2.png">
 
 ## Database ERD
 <img width="514" alt="image" src="https://user-images.githubusercontent.com/89020004/216829236-1d628bc1-942b-41e4-90ed-fccdc6f515d2.png">
