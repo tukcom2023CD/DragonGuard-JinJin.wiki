@@ -10,7 +10,7 @@ https://ohksj77.github.io/DragonGuard-JinJin-API-Docs/
 <img width="645" alt="image" src="https://user-images.githubusercontent.com/89020004/221350917-a39bf29b-8fb2-408d-976d-b97de6437cc2.png">
 
 ## Database ERD
-<img width="645" alt="1" src="https://user-images.githubusercontent.com/89020004/226558189-0d22dd73-052d-4311-a66b-2638ccfd63a6.png">
+<img width="645" alt="image" src="https://user-images.githubusercontent.com/89020004/227118284-fc403d20-55ba-40ca-b976-ca2c8eee7136.png">
 
 ## 시스템구성도 
 ![image](https://user-images.githubusercontent.com/89020004/218316588-a0d6ee87-ddf5-4b39-baa6-7d7144fd2416.png)
