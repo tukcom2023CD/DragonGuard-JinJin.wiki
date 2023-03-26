@@ -3,7 +3,7 @@
 <img width="306" alt="image" src="https://user-images.githubusercontent.com/89020004/215414523-e703a7b7-733d-46dd-955a-705ef3d10999.png">
 
 ## API 명세
-### Backend API (2023-03-08 Updated)
+### Backend API (2023-03-26 Updated)
 https://ohksj77.github.io/DragonGuard-JinJin-API-Docs/
 
 ### Kafka Topics
