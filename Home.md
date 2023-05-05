@@ -2,7 +2,7 @@
 
 ## 시스템
 * [시스템 기능 명세](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8)
-* [API 명세](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#backend-api-2023-04-04-updated)
+* [API 명세](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#backend-api-2023-05-05-updated)
 * [Database ERD](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#database-erd)
 * [시스템 구성도](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B5%AC%EC%84%B1%EB%8F%84)
 * [모듈 구성도](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#%EB%AA%A8%EB%93%88%EA%B5%AC%EC%84%B1%EB%8F%84)
