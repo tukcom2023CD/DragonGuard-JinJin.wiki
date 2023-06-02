@@ -13,7 +13,16 @@ https://ohksj77.github.io/DragonGuard-JinJin-API-Docs/
 <img width="855" alt="image" src="https://user-images.githubusercontent.com/89020004/231059077-5204f000-37d1-4d27-9cd5-741a6140235e.png">
 
 ## 시스템구성도 
-![image](https://user-images.githubusercontent.com/89020004/218316588-a0d6ee87-ddf5-4b39-baa6-7d7144fd2416.png)
+![image](https://github.com/tukcom2023CD/DragonGuard-JinJin/assets/89020004/75f5aa9f-a833-4b63-bdc7-98553193cf76)
+
+## CI/CD Flow
+![image](https://github.com/tukcom2023CD/DragonGuard-JinJin/assets/89020004/e2cbac40-4700-436c-993f-873dfbe332e0)
+
+## Jenkins
+<img width="820" alt="jenkins" src="https://github.com/tukcom2023CD/DragonGuard-JinJin/assets/89020004/1c7c1dab-4f17-48d4-9e87-1b3d99541322">
+
+## ArgoCD
+<img width="907" alt="argocd" src="https://github.com/tukcom2023CD/DragonGuard-JinJin/assets/89020004/c6278f90-312c-43cb-b751-ce0dc4be921c">
 
 ## 모듈구성도
 ![image](https://user-images.githubusercontent.com/89020004/213208578-65bc5d97-8d46-456d-bd93-bb7dd79eec71.png)
