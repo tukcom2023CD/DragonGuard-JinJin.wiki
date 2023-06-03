@@ -16,7 +16,7 @@ https://ohksj77.github.io/DragonGuard-JinJin-API-Docs/
 ![image](https://github.com/tukcom2023CD/DragonGuard-JinJin/assets/89020004/75f5aa9f-a833-4b63-bdc7-98553193cf76)
 
 ## CI/CD Flow
-![image](https://github.com/tukcom2023CD/DragonGuard-JinJin/assets/89020004/e2cbac40-4700-436c-993f-873dfbe332e0)
+<img width="835" alt="image" src="https://github.com/tukcom2023CD/DragonGuard-JinJin/assets/89020004/109d420f-9c59-4db8-be39-480b026d375f">
 
 ## Jenkins
 <img width="820" alt="jenkins" src="https://github.com/tukcom2023CD/DragonGuard-JinJin/assets/89020004/1c7c1dab-4f17-48d4-9e87-1b3d99541322">
