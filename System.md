@@ -15,6 +15,7 @@ https://ohksj77.github.io/DragonGuard-JinJin-API-Docs/
 ## 시스템구성도 
 ![image](https://github.com/tukcom2023CD/DragonGuard-JinJin/assets/89020004/5dbf7b2e-cbc6-4412-882f-f20d848627a8)
 - Cloud Architecture
+
 ![image](https://github.com/tukcom2023CD/DragonGuard-JinJin/assets/89020004/dbbbd6cf-5d62-4b17-91cb-292dee847027)
 
 ## CI/CD Flow
