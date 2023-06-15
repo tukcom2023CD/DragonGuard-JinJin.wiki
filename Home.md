@@ -7,7 +7,7 @@
 * [시스템 구성도](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B5%AC%EC%84%B1%EB%8F%84)
 * [CI/CD Flow](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#cicd-flow)
 * [모듈 구성도](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#%EB%AA%A8%EB%93%88%EA%B5%AC%EC%84%B1%EB%8F%84)
-* [테스트 커버리지](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BB%A4%EB%B2%84%EB%A6%AC%EC%A7%80)
+* [테스트 커버리지](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#test-coverage)
 
 ## Project 컨벤션
 * [Git 커밋 메시지 규칙](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/Project-%EC%BB%A8%EB%B2%A4%EC%85%98#git-commit-%EA%B7%9C%EC%B9%99)
