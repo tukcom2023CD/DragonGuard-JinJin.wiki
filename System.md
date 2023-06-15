@@ -30,5 +30,5 @@ https://ohksj77.github.io/DragonGuard-JinJin-API-Docs/
 ## 모듈구성도
 ![image](https://user-images.githubusercontent.com/89020004/213208578-65bc5d97-8d46-456d-bd93-bb7dd79eec71.png)
 
-## 테스트 커버리지
+## Test Coverage
 <img width="1258" alt="image" src="https://github.com/tukcom2023CD/DragonGuard-JinJin/assets/89020004/8b07521e-4e11-40e7-8e5d-6c1951dadd4e">
