@@ -6,7 +6,7 @@
 * [Kafka Topics](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#kafka-topics)
 * [Database ERD](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#database-erd)
 * [Entity Diagram](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#entity-diagram)
-* [시스템 구성도](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B5%AC%EC%84%B1%EB%8F%84)
+* [시스템 구성도](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%84%B1%EB%8F%84)
 * [Cloud Architecture](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#cloud-architecture)
 * [CI/CD Flow](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#cicd-flow)
 * [Jenkins](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#jenkins)
