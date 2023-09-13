@@ -2,7 +2,7 @@
 
 ## 시스템
 * [시스템 기능 요구사항 명세](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8)
-* [API 명세](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#backend-api-2023-05-05-updated)
+* [API 명세](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#api-%EB%AA%85%EC%84%B8)
 * [Kafka Topics](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#kafka-topics)
 * [Database ERD](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#database-erd)
 * [Entity Diagram](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#entity-diagram)
