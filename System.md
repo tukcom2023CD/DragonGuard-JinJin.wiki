@@ -15,7 +15,7 @@ https://ohksj77.github.io/DragonGuard-JinJin-API-Docs/
 ## Entity Diagram
 ![image](https://github.com/tukcom2023CD/DragonGuard-JinJin/assets/89020004/9c20d930-a893-4cab-9e96-bdcefb6cca83)
 
-## 시스템구성도 
+## 시스템 구성도 
 ![image](https://github.com/tukcom2023CD/DragonGuard-JinJin/assets/89020004/5dbf7b2e-cbc6-4412-882f-f20d848627a8)
 
 ## Cloud Architecture
