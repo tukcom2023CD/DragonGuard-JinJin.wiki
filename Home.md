@@ -10,7 +10,7 @@
 * [Cloud Architecture](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#cloud-architecture)
 * [CI/CD Flow](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#cicd-flow)
 * [Jenkins](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#jenkins)
-* [Argo CD](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#argocd)
+* [ArgoCD](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#argocd)
 * [Grafana Prometheus](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#grafana-prometheus)
 * [Test Coverage](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#test-coverage)
 
