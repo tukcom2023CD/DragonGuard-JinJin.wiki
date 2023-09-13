@@ -1,13 +1,18 @@
 # 블록체인 기반 깃 랭크 시스템
 
 ## 시스템
-* [시스템 기능 명세](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8)
+* [시스템 기능 요구사항 명세](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8)
 * [API 명세](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#backend-api-2023-05-05-updated)
+* [Kafka Topics](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#kafka-topics)
 * [Database ERD](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#database-erd)
+* [Entity Diagram](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#entity-diagram)
 * [시스템 구성도](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B5%AC%EC%84%B1%EB%8F%84)
+* [Cloud Architecture](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#cloud-architecture)
 * [CI/CD Flow](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#cicd-flow)
-* [모듈 구성도](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#%EB%AA%A8%EB%93%88%EA%B5%AC%EC%84%B1%EB%8F%84)
-* [테스트 커버리지](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#test-coverage)
+* [Jenkins](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#jenkins)
+* [Argo CD](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#argocd)
+* [Grafana Prometheus](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#grafana-prometheus)
+* [Test Coverage](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#test-coverage)
 
 ## Project 컨벤션
 * [Git 커밋 메시지 규칙](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/Project-%EC%BB%A8%EB%B2%A4%EC%85%98#git-commit-%EA%B7%9C%EC%B9%99)
