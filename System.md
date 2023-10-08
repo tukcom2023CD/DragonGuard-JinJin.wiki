@@ -7,7 +7,7 @@
 https://ohksj77.github.io/DragonGuard-JinJin-API-Docs/
 
 ## Kafka Topics
-![image](https://github.com/tukcom2023CD/DragonGuard-JinJin/assets/89020004/6c69c95f-f438-409a-a520-408832cd0a91)
+![스크린샷 2023-10-09 오전 4 36 02](https://github.com/tukcom2023CD/DragonGuard-JinJin/assets/89020004/72ca4e6c-16fc-43a9-ae37-5811b1d6ba06)
 
 ## Database ERD
 ![image](https://github.com/tukcom2023CD/DragonGuard-JinJin/assets/89020004/a11bdc31-66da-45e4-bbc1-be9d6c5082d6)
