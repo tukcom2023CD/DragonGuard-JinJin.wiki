@@ -2,6 +2,7 @@
 
 ## 기술 이슈
 * [Redis Sorted Set으로 기존 DB 페이징 기반 랭킹 시스템 개선](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/Redis-Sorted-Set%EC%9C%BC%EB%A1%9C-%EA%B8%B0%EC%A1%B4-DB-%ED%8E%98%EC%9D%B4%EC%A7%95-%EA%B8%B0%EB%B0%98-%EB%9E%AD%ED%82%B9-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B0%9C%EC%84%A0)
+* [Latency 개선을 위한 Kafka 비동기 처리와 dlt 처리](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/%EB%B9%84%EB%8F%99%EA%B8%B0-%EC%B2%98%EB%A6%AC%EB%A5%BC-%EC%9C%84%ED%95%9C-Kafka-%EB%8F%84%EC%9E%85%EA%B3%BC-dlt-%EC%B2%98%EB%A6%AC)
 
 ## 시스템
 * [시스템 기능 요구사항 명세](https://github.com/tukcom2023CD/DragonGuard-JinJin/wiki/System#%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8)
