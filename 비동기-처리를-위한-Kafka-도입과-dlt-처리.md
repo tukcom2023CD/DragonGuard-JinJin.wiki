@@ -22,9 +22,6 @@
 
 ![image](https://github.com/tukcom2023CD/DragonGuard-JinJin/assets/89020004/111b33fa-5973-4f89-aa07-31d3a05fd410)
 
-### 참고 (Kafka Topics)
-![image](https://github.com/tukcom2023CD/DragonGuard-JinJin/assets/89020004/9edc9870-b788-4ef6-9195-0d5f08528535)
-
 ## 결론
 
 ---
